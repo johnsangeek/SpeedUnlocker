@@ -18,5 +18,6 @@ L'app n'est pas enregistrée chez Apple, donc macOS la bloque une fois :
 
 L'interface et le détecteur d'enculeries sont de John Santi.
 
-**Merci à Marcus** pour son bout de code : le moteur qui fait toutes les étapes hors écran, c'est lui.
-Son app, AutoUnlock, est disponible [sur son GitHub](https://github.com/MarcusElmett/AutoUnlock-releases).
+Merci à Marcus, qui a partagé son back-end. Tout le système headless et automatique vient de lui.
+
+[AutoUnlock, le repo de Marcus](https://github.com/MarcusElmett/AutoUnlock-releases)
