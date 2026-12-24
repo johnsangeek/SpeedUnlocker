@@ -3,7 +3,7 @@
 Colle le lien d'un free download, l'app fait les étapes demandées par l'artiste et range le son sur ton Mac.
 Compatible Hypeddit, Droploud, GateRush et StillHype. Mac Apple Silicon, macOS 14 ou plus récent.
 
-**Bientôt disponible** sur [speedunlocker.johnsantimusic.com](https://speedunlocker.johnsantimusic.com).
+**[Télécharger pour Mac](https://github.com/johnsangeek/SpeedUnlocker/releases/latest/download/SpeedUnlocker.dmg)** ou passe par [speedunlocker.johnsantimusic.com](https://speedunlocker.johnsantimusic.com).
 
 ## Ouvrir l'app la première fois
 
