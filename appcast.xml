@@ -3,6 +3,12 @@
   <channel>
     <title>Speed Unlocker</title>
     <item>
+      <title>Speed Unlocker 1.0.4</title>
+      <sparkle:version>2.0.20261225115824</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <enclosure url="https://github.com/johnsangeek/SpeedUnlocker/releases/download/build-2.0.20261225115824/SpeedUnlocker.dmg" length="23064576" type="application/octet-stream" sparkle:edSignature="lUsPnXR6ckuZB1BQwYIg6IcvZIt/YF4auR9aBv0XBAqik1rF1ziU6yvlhDz7JP9XL/ic5wFtVr5uNyg+++uuDg==" />
+    </item>
+    <item>
       <title>Speed Unlocker 1.0.3</title>
       <sparkle:version>2.0.20261224234359</sparkle:version>
       <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
